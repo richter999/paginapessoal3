@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil Simples</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Meu Perfil</h1>
+
+    <div id="foto"></div>
+
+    <h2 id="nome">Nome de Usuário</h2>
+
+    <p id="descricao">
+        Estudante de ADS e interessado na área de tecnologia.
+    </p>
+
+    <button onclick="mostrarMenu()">Editar Perfil</button>
+
+    <div id="menu">
+
+        <div>
+            <input type="text" id="novoNome" placeholder="Novo nome">
+            <button onclick="mudarNome()">Mudar Nome</button>
+        </div>
+
+        <div>
+            <input type="text" id="novaCor" placeholder="Ex: red, blue, green">
+            <button onclick="mudarCor()">Mudar Cor do Perfil</button>
+        </div>
+
+        <div>
+            <input type="text" id="novaDescricao" placeholder="Nova descrição">
+            <button onclick="mudarDescricao()">Mudar Descrição</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
